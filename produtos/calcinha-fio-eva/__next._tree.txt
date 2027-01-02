@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/3t4tq4sss6go0.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/brand/izzaloh-horizontal-branco.svg","image"]
+:HL["/produtos/ling-014-branco.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"calcinha-fio-eva","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"produtos","h":262208,"c":"$Q2"}]]
+0:{"b":"p5ivJkLdK85tYOFJyFugv","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

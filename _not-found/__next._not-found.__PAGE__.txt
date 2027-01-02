@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/114pk4buf249y.js"
+b:I[5014,["$a"],"default"]
+c:I[22016,["$a"],""]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+15:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-6xl px-5 py-12","children":["$","div",null,{"className":"flex flex-col items-center py-14 text-center","children":[["$","span",null,{"className":"relative grid size-24 place-items-center rounded-full bg-linear-135 from-coral/10 to-violet/10 text-rose-deep","aria-hidden":"true","children":[["$","span",null,{"className":"absolute -inset-3 rounded-full border border-dashed border-rose/40 motion-safe:animate-[spin_40s_linear_infinite]"}],["$","span",null,{"className":"absolute -top-1 right-1 size-3 rounded-full bg-brand-gradient"}],["$","$Lb",null,{"icon":{"name":"search-x","size":24,"node":[["path",{"d":"m13.5 8.5-5 5","key":"1cs55j"}],["path",{"d":"m8.5 8.5 5 5","key":"a8mexj"}],["circle",{"cx":"11","cy":"11","r":"8","key":"4ej97u"}],["path",{"d":"m21 21-4.3-4.3","key":"1qie3q"}]]},"className":"size-11 motion-safe:animate-float","strokeWidth":1.25}]]}],["$","div",null,{"className":"mt-8 font-display text-3xl","children":["$","h1",null,{"className":"text-5xl","children":"Página não encontrada"}]}],["$","p",null,{"className":"mt-2 max-w-md text-stone","children":"O endereço pode ter mudado. Que tal voltar para o início?"}],["$","div",null,{"className":"mt-6 flex flex-wrap justify-center gap-3","children":["$","$Lc",null,{"href":"/","className":"inline-flex min-h-12 items-center whitespace-nowrap justify-center gap-2 rounded-full px-6 font-label text-sm font-medium tracking-[0.12em] uppercase transition-colors bg-ink text-paper hover:bg-rose-deep ","children":"Ir para o início"}]}]]}]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F7F3EE"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IZZALOH | Lingerie e 3D"}],["$","meta","1",{"name":"description","content":"IZZALOH é uma marca de família: lingerie de algodão confortável e peças funcionais em impressão 3D."}],["$","meta","2",{"name":"application-name","content":"IZZALOH"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"IZZALOH | Lingerie e 3D"}],["$","meta","6",{"property":"og:description","content":"IZZALOH é uma marca de família: lingerie de algodão confortável e peças funcionais em impressão 3D."}],["$","meta","7",{"property":"og:site_name","content":"IZZALOH"}],["$","meta","8",{"property":"og:locale","content":"pt_BR"}],["$","meta","9",{"property":"og:image","content":"https://www.izzaloh.com.br/opengraph-image.png?opengraph-image.0lsdmtl96nkbc.png"}],["$","meta","10",{"property":"og:image:type","content":"image/png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"IZZALOH — Lingerie e 3D"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"IZZALOH | Lingerie e 3D"}],["$","meta","17",{"name":"twitter:description","content":"IZZALOH é uma marca de família: lingerie de algodão confortável e peças funcionais em impressão 3D."}],["$","meta","18",{"name":"twitter:image","content":"https://www.izzaloh.com.br/opengraph-image.png?opengraph-image.0lsdmtl96nkbc.png"}],["$","meta","19",{"name":"twitter:image:alt","content":"IZZALOH — Lingerie e 3D"}],["$","meta","20",{"name":"twitter:image:type","content":"image/png"}],["$","meta","21",{"name":"twitter:image:width","content":"1200"}],["$","meta","22",{"name":"twitter:image:height","content":"630"}],["$","link","23",{"rel":"icon","href":"/icon.svg?icon.0i5cev0vshdgj.svg","sizes":"any","type":"image/svg+xml"}],["$","link","24",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3kablp3c2o12g.png","sizes":"180x180","type":"image/png"}],["$","$L15","25",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"p5ivJkLdK85tYOFJyFugv"}
+f:null
+17:true
+8:300
+8:C
+6:"$undefined"
+16:"$undefined"
+10:"$undefined"

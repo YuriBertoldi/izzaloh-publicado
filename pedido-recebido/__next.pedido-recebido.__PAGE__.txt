@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/114pk4buf249y.js"
+b:"/_next/static/chunks/1941i1h5rspek.js"
+c:I[74510,["$a","$b"],"ClearCart"]
+d:I[22016,["$a","$b"],""]
+e:I[97367,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-6xl px-5 py-16 md:py-24","children":[["$","$Lc",null,{}],["$","h1",null,{"className":"text-5xl","children":"Recebemos o seu pedido"}],["$","div",null,{"className":"mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-stone","children":[["$","p",null,{"children":["Assim que o pagamento for aprovado, preparamos a sua compra em até ",3," dias úteis. Cartão e Pix costumam ser aprovados na hora; boleto leva até um dia útil."]}],["$","p",null,{"children":["Ficou com alguma dúvida? Fale com a gente pelo WhatsApp ","(27) 99203-2851","."]}]]}],["$","div",null,{"className":"mt-8 flex flex-wrap gap-3","children":[["$","$Ld",null,{"href":"/","className":"inline-flex min-h-12 items-center whitespace-nowrap justify-center gap-2 rounded-full px-6 font-label text-sm font-medium tracking-[0.12em] uppercase transition-colors bg-ink text-paper hover:bg-rose-deep ","children":"Voltar ao início"}],["$","a",null,{"href":"https://wa.me/5527992032851?text=Ol%C3%A1!%20Fiz%20uma%20compra%20no%20site%20da%20IZZALOH.","target":"_blank","rel":"noopener noreferrer","className":"inline-flex min-h-12 items-center whitespace-nowrap justify-center gap-2 rounded-full px-6 font-label text-sm font-medium tracking-[0.12em] uppercase transition-colors bg-whatsapp text-paper hover:brightness-110 ","children":"Chamar no WhatsApp"}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1941i1h5rspek.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+1:[["children",{"s":"pedido-recebido","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F7F3EE"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pedido recebido | IZZALOH"}],["$","meta","1",{"name":"description","content":"IZZALOH é uma marca de família: lingerie de algodão confortável e peças funcionais em impressão 3D."}],["$","meta","2",{"name":"application-name","content":"IZZALOH"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"property":"og:title","content":"Pedido recebido | IZZALOH"}],["$","meta","7",{"property":"og:description","content":"IZZALOH é uma marca de família: lingerie de algodão confortável e peças funcionais em impressão 3D."}],["$","meta","8",{"property":"og:site_name","content":"IZZALOH"}],["$","meta","9",{"property":"og:locale","content":"pt_BR"}],["$","meta","10",{"property":"og:image","content":"https://www.izzaloh.com.br/opengraph-image.png?opengraph-image.0lsdmtl96nkbc.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"IZZALOH — Lingerie e 3D"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Pedido recebido | IZZALOH"}],["$","meta","18",{"name":"twitter:description","content":"IZZALOH é uma marca de família: lingerie de algodão confortável e peças funcionais em impressão 3D."}],["$","meta","19",{"name":"twitter:image","content":"https://www.izzaloh.com.br/opengraph-image.png?opengraph-image.0lsdmtl96nkbc.png"}],["$","meta","20",{"name":"twitter:image:alt","content":"IZZALOH — Lingerie e 3D"}],["$","meta","21",{"name":"twitter:image:type","content":"image/png"}],["$","meta","22",{"name":"twitter:image:width","content":"1200"}],["$","meta","23",{"name":"twitter:image:height","content":"630"}],["$","link","24",{"rel":"icon","href":"/icon.svg?icon.0i5cev0vshdgj.svg","sizes":"any","type":"image/svg+xml"}],["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3kablp3c2o12g.png","sizes":"180x180","type":"image/png"}],["$","$L16","26",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"p5ivJkLdK85tYOFJyFugv"}
+10:null
+18:true
+8:300
+8:C
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"

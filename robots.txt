@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /carrinho/
+Disallow: /pedido-recebido/
+
+Sitemap: https://www.izzaloh.com.br/sitemap.xml
